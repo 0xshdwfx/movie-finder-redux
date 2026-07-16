@@ -12,5 +12,5 @@ FontAwesome was used for icons.
 
 ### `Project URL`
 
-https://movie-finder.shahbazc.com/
+
 
